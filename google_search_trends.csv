@@ -1,0 +1,301 @@
+Date,Country,Category,Search Term,Search Volume,Device Type
+2024-10-20,UK,Technology,AI,33098,Mobile
+2024-08-25,Australia,Travel,Rishikesh,72482,Mobile
+2023-01-29,USA,Education,MBA,13280,Mobile
+2024-06-23,USA,Travel,Dubai,74563,Mobile
+2023-07-16,Germany,Education,MBA,78236,Desktop
+2024-09-15,Germany,Technology,ChatGPT,45597,Desktop
+2024-11-10,UK,Travel,Paris,14396,Mobile
+2023-11-12,UK,Entertainment,Taylor Swift,80131,Desktop
+2024-04-21,USA,Technology,Google Pixel,50615,Mobile
+2024-07-14,Canada,Education,Data Science,48400,Tablet
+2023-02-05,Australia,Travel,Rishikesh,30871,Desktop
+2023-03-26,Germany,Technology,ChatGPT,37434,Desktop
+2023-11-26,UK,Health,Meditation,28460,Tablet
+2024-06-23,Australia,Health,Yoga,23431,Tablet
+2024-02-18,Germany,Travel,Paris,36382,Tablet
+2024-09-01,UK,Education,Python,8331,Mobile
+2023-12-24,UK,Technology,iPhone,9675,Mobile
+2023-07-09,Australia,Education,Data Science,66435,Desktop
+2023-08-20,India,Entertainment,Netflix,33325,Tablet
+2023-08-20,Australia,Education,IELTS,77622,Desktop
+2023-11-19,India,Education,MBA,19131,Tablet
+2024-11-03,USA,Entertainment,Taylor Swift,15371,Mobile
+2024-06-16,USA,Travel,New York,51432,Desktop
+2024-04-14,UK,Education,MBA,73512,Mobile
+2024-11-03,UK,Technology,Cloud Computing,85012,Desktop
+2024-01-21,India,Technology,iPhone,60470,Mobile
+2024-11-10,India,Health,Fitness,67542,Mobile
+2024-06-23,India,Health,Fitness,21032,Desktop
+2024-11-24,Canada,Travel,Dubai,1074,Tablet
+2023-01-15,USA,Health,Mental Health,48576,Desktop
+2023-07-30,Canada,Travel,Rishikesh,11322,Mobile
+2024-11-10,Canada,Entertainment,Taylor Swift,17483,Mobile
+2023-05-28,UK,Entertainment,FIFA,70163,Tablet
+2024-04-28,Australia,Entertainment,Netflix,91422,Mobile
+2024-08-18,Australia,Health,Mental Health,49944,Desktop
+2023-04-16,India,Education,MBA,30451,Mobile
+2024-06-09,Canada,Health,Yoga,31161,Tablet
+2023-03-05,Australia,Travel,Rishikesh,83719,Mobile
+2023-01-29,UK,Travel,Rishikesh,10287,Tablet
+2024-08-18,Germany,Travel,Bali,29080,Tablet
+2024-05-26,Germany,Travel,Dubai,32850,Desktop
+2023-03-26,USA,Entertainment,Netflix,87374,Desktop
+2023-12-31,Germany,Health,Mental Health,96561,Mobile
+2023-12-24,Australia,Technology,AI,45473,Mobile
+2023-06-18,Canada,Travel,Paris,59800,Mobile
+2023-09-03,Germany,Entertainment,Netflix,33742,Mobile
+2023-03-26,USA,Entertainment,FIFA,86477,Tablet
+2024-11-03,India,Technology,AI,22798,Desktop
+2023-07-09,Germany,Entertainment,Cricket,8685,Mobile
+2023-12-10,UK,Entertainment,Taylor Swift,60638,Desktop
+2024-08-11,Australia,Entertainment,FIFA,64788,Mobile
+2023-07-09,USA,Travel,Bali,76914,Tablet
+2024-10-27,UK,Education,Tableau,8492,Mobile
+2024-03-24,Canada,Education,MBA,21635,Mobile
+2023-06-11,USA,Education,Tableau,78992,Mobile
+2023-04-16,Canada,Travel,New York,33271,Tablet
+2024-07-07,USA,Education,Tableau,55948,Tablet
+2024-04-07,UK,Education,IELTS,35179,Mobile
+2023-08-20,Germany,Health,Meditation,18154,Tablet
+2023-10-08,USA,Health,Mental Health,2220,Desktop
+2023-03-26,USA,Education,IELTS,71468,Mobile
+2023-04-23,UK,Education,Data Science,10016,Mobile
+2023-05-21,Germany,Health,COVID Vaccine,72200,Tablet
+2024-08-04,Canada,Health,Fitness,2025,Tablet
+2024-08-11,USA,Education,Data Science,18601,Desktop
+2024-10-27,Canada,Technology,AI,21374,Desktop
+2023-07-02,Australia,Health,Fitness,45942,Mobile
+2024-03-10,UK,Health,Fitness,7658,Mobile
+2023-02-05,USA,Entertainment,Avengers,44719,Mobile
+2024-10-20,Germany,Health,Meditation,73309,Tablet
+2023-01-08,USA,Entertainment,FIFA,10862,Tablet
+2023-01-29,UK,Travel,Dubai,77350,Tablet
+2023-04-23,USA,Travel,New York,41404,Desktop
+2023-07-02,Australia,Technology,iPhone,33706,Tablet
+2024-11-24,Canada,Technology,iPhone,54264,Tablet
+2023-05-21,India,Travel,Paris,55040,Mobile
+2023-12-31,Australia,Travel,Bali,97345,Mobile
+2024-09-15,USA,Health,Meditation,51140,Mobile
+2023-06-25,Germany,Entertainment,Netflix,46830,Desktop
+2023-01-22,Australia,Travel,Paris,26313,Desktop
+2023-02-26,UK,Health,COVID Vaccine,47025,Tablet
+2024-08-25,Canada,Education,MBA,44404,Mobile
+2023-06-04,Canada,Technology,iPhone,35795,Mobile
+2024-01-21,UK,Technology,Cloud Computing,96491,Desktop
+2024-03-31,USA,Entertainment,FIFA,51488,Tablet
+2023-02-05,Australia,Travel,Bali,58154,Mobile
+2024-09-01,Australia,Education,IELTS,98248,Tablet
+2024-01-21,USA,Travel,Bali,88062,Desktop
+2024-08-11,USA,Education,Data Science,95339,Desktop
+2024-08-18,Germany,Education,Data Science,43753,Desktop
+2023-04-23,India,Health,Fitness,56108,Tablet
+2024-06-30,Canada,Entertainment,Netflix,40446,Desktop
+2023-09-24,UK,Education,Tableau,28549,Desktop
+2024-08-04,UK,Education,IELTS,61946,Desktop
+2024-03-31,Germany,Entertainment,Netflix,97463,Mobile
+2024-03-31,Australia,Technology,iPhone,83960,Tablet
+2024-11-03,India,Health,Yoga,89184,Desktop
+2023-05-07,USA,Travel,Paris,7057,Mobile
+2024-11-17,USA,Entertainment,FIFA,60692,Desktop
+2024-09-29,Australia,Education,Python,51328,Desktop
+2023-05-07,Australia,Entertainment,Netflix,91128,Mobile
+2023-07-16,India,Technology,Google Pixel,92214,Tablet
+2024-05-12,India,Entertainment,Taylor Swift,16906,Desktop
+2024-08-18,Canada,Travel,New York,74259,Tablet
+2024-06-30,Australia,Health,Mental Health,67162,Desktop
+2023-05-21,Australia,Education,MBA,63216,Desktop
+2024-07-21,UK,Health,Meditation,69327,Desktop
+2024-01-28,USA,Travel,Bali,94525,Desktop
+2023-10-22,UK,Travel,Bali,71798,Mobile
+2023-07-23,Germany,Travel,Paris,91957,Mobile
+2024-01-07,Germany,Travel,Rishikesh,44369,Tablet
+2023-02-19,India,Entertainment,Cricket,56069,Desktop
+2024-11-10,Canada,Education,Tableau,50857,Desktop
+2023-09-24,Germany,Technology,iPhone,55921,Tablet
+2023-07-16,Germany,Education,IELTS,29760,Desktop
+2023-01-22,Germany,Entertainment,Cricket,45057,Tablet
+2024-02-18,India,Entertainment,Netflix,82560,Tablet
+2024-06-09,Canada,Technology,Google Pixel,87900,Mobile
+2023-04-30,Germany,Technology,Google Pixel,24819,Mobile
+2023-10-15,India,Health,Mental Health,60598,Desktop
+2023-09-03,Germany,Health,Mental Health,34065,Mobile
+2024-10-27,Canada,Entertainment,Taylor Swift,7826,Desktop
+2024-11-24,Australia,Travel,Rishikesh,6276,Mobile
+2023-01-15,Canada,Travel,Paris,20973,Mobile
+2024-08-18,USA,Travel,New York,74920,Mobile
+2024-11-17,UK,Entertainment,Avengers,22992,Tablet
+2024-11-24,India,Education,Tableau,41768,Mobile
+2023-10-01,Canada,Education,Tableau,89781,Desktop
+2023-03-05,Canada,Entertainment,Netflix,91520,Tablet
+2024-09-15,UK,Travel,Rishikesh,90687,Tablet
+2023-02-05,UK,Technology,Cloud Computing,70827,Desktop
+2024-03-24,Australia,Health,Yoga,45725,Mobile
+2023-04-02,Germany,Entertainment,Cricket,48472,Tablet
+2024-01-21,India,Entertainment,Netflix,97180,Tablet
+2024-04-21,Germany,Health,Fitness,61931,Desktop
+2023-10-15,India,Education,Data Science,12359,Desktop
+2024-11-03,Germany,Entertainment,Netflix,75691,Tablet
+2023-01-22,Germany,Entertainment,Avengers,43600,Mobile
+2023-11-12,UK,Entertainment,Netflix,45608,Desktop
+2024-05-12,USA,Education,Data Science,68715,Mobile
+2024-10-06,Germany,Technology,ChatGPT,65038,Tablet
+2024-07-28,Australia,Travel,New York,65332,Desktop
+2023-09-17,India,Technology,AI,54005,Tablet
+2024-08-11,Canada,Travel,Bali,49368,Desktop
+2023-11-05,Germany,Education,IELTS,98771,Tablet
+2024-09-15,Germany,Health,COVID Vaccine,36509,Desktop
+2023-04-16,Australia,Health,Meditation,26242,Desktop
+2024-11-10,Australia,Technology,Cloud Computing,25267,Mobile
+2023-09-03,Australia,Travel,New York,78278,Tablet
+2023-03-26,India,Education,Data Science,39829,Mobile
+2023-09-24,USA,Health,Meditation,93801,Tablet
+2023-02-05,USA,Travel,Bali,73529,Desktop
+2023-04-02,USA,Travel,New York,76243,Desktop
+2024-01-28,UK,Entertainment,Cricket,25164,Mobile
+2023-04-09,USA,Health,Mental Health,53521,Desktop
+2024-07-14,Australia,Technology,Cloud Computing,8026,Mobile
+2023-09-24,USA,Travel,Dubai,33530,Mobile
+2024-06-23,Canada,Education,MBA,82057,Mobile
+2024-02-04,Germany,Education,MBA,39974,Tablet
+2024-05-19,Canada,Entertainment,Avengers,8894,Tablet
+2024-07-14,India,Technology,ChatGPT,35687,Tablet
+2023-07-30,India,Technology,ChatGPT,73350,Mobile
+2023-12-31,Germany,Travel,Rishikesh,91357,Tablet
+2023-01-29,India,Entertainment,Avengers,38762,Tablet
+2023-03-05,Australia,Health,Mental Health,31595,Desktop
+2024-01-14,USA,Education,Python,72376,Mobile
+2023-05-07,USA,Travel,Bali,8816,Mobile
+2024-10-27,Canada,Health,Fitness,38828,Desktop
+2024-09-08,UK,Technology,Google Pixel,92715,Desktop
+2024-04-28,Germany,Health,Fitness,58377,Mobile
+2024-01-21,Australia,Education,Tableau,43247,Tablet
+2023-03-19,India,Health,Yoga,89381,Tablet
+2024-11-10,Australia,Education,Tableau,36325,Tablet
+2024-02-25,Canada,Technology,ChatGPT,86394,Desktop
+2024-06-02,Germany,Health,Meditation,84202,Desktop
+2023-11-05,Germany,Technology,Google Pixel,44687,Desktop
+2023-10-22,Germany,Technology,ChatGPT,91921,Desktop
+2024-11-10,Canada,Health,Mental Health,5809,Desktop
+2023-08-13,UK,Technology,iPhone,16194,Desktop
+2024-08-11,Canada,Education,Tableau,61552,Desktop
+2024-04-07,UK,Technology,ChatGPT,82609,Desktop
+2023-07-02,UK,Entertainment,Taylor Swift,72987,Mobile
+2024-09-15,Germany,Health,Mental Health,16915,Mobile
+2024-09-22,India,Education,Python,41730,Tablet
+2023-12-31,USA,Technology,Cloud Computing,30451,Mobile
+2024-07-28,India,Entertainment,Taylor Swift,66323,Tablet
+2024-09-22,UK,Health,Fitness,55459,Desktop
+2024-02-11,Canada,Entertainment,Netflix,19958,Desktop
+2024-03-31,Australia,Travel,Dubai,18892,Mobile
+2023-10-29,Canada,Health,Mental Health,36018,Mobile
+2024-06-09,Canada,Health,COVID Vaccine,87499,Desktop
+2024-04-21,Germany,Travel,New York,46236,Desktop
+2023-12-03,Germany,Education,IELTS,43176,Mobile
+2023-12-10,India,Travel,Dubai,54841,Mobile
+2024-09-22,Germany,Health,Mental Health,51604,Tablet
+2023-01-29,India,Travel,New York,66836,Tablet
+2024-01-28,USA,Health,Yoga,69937,Desktop
+2023-12-31,Australia,Technology,ChatGPT,21232,Mobile
+2023-10-29,Canada,Entertainment,Avengers,91794,Desktop
+2024-08-25,Canada,Technology,iPhone,50808,Desktop
+2023-01-29,Canada,Entertainment,FIFA,9968,Mobile
+2024-10-27,USA,Health,Meditation,57881,Mobile
+2023-05-28,Australia,Technology,Google Pixel,40251,Mobile
+2023-02-19,UK,Technology,iPhone,47984,Desktop
+2023-08-06,Canada,Entertainment,Netflix,55008,Tablet
+2023-06-04,USA,Travel,Paris,80887,Desktop
+2024-03-17,Canada,Education,Python,19758,Mobile
+2024-02-11,UK,Entertainment,Avengers,88404,Mobile
+2024-08-25,Canada,Entertainment,Avengers,21706,Mobile
+2024-06-09,UK,Entertainment,Avengers,84746,Desktop
+2023-09-24,India,Health,Mental Health,51422,Desktop
+2023-12-03,Canada,Technology,ChatGPT,48049,Tablet
+2023-01-15,Australia,Health,COVID Vaccine,52879,Desktop
+2024-09-01,Australia,Technology,Cloud Computing,7428,Tablet
+2024-11-24,India,Entertainment,Avengers,80569,Desktop
+2024-07-07,UK,Travel,Paris,89835,Tablet
+2024-07-14,Australia,Travel,Rishikesh,6167,Desktop
+2024-06-02,UK,Entertainment,Taylor Swift,96991,Mobile
+2023-10-15,Australia,Technology,iPhone,55460,Mobile
+2024-04-28,UK,Travel,Paris,70579,Tablet
+2023-08-13,Germany,Health,Meditation,39684,Tablet
+2024-02-18,USA,Health,Yoga,19449,Mobile
+2023-11-19,USA,Entertainment,FIFA,52717,Mobile
+2023-04-16,Germany,Health,Fitness,49311,Tablet
+2023-12-03,Australia,Health,Fitness,49689,Mobile
+2023-01-22,Canada,Travel,New York,74584,Desktop
+2024-07-28,USA,Education,Python,84283,Desktop
+2023-04-09,India,Health,Mental Health,6943,Mobile
+2023-04-09,USA,Health,Mental Health,31775,Tablet
+2024-02-11,UK,Travel,New York,88881,Tablet
+2024-06-09,Australia,Education,MBA,96236,Mobile
+2024-03-10,Canada,Entertainment,Taylor Swift,54492,Desktop
+2023-07-09,Germany,Technology,iPhone,59287,Mobile
+2024-09-01,UK,Health,Yoga,72364,Tablet
+2023-12-17,UK,Health,Yoga,25878,Mobile
+2024-08-11,India,Entertainment,Taylor Swift,85109,Tablet
+2023-02-12,UK,Education,Tableau,32925,Mobile
+2023-02-26,Canada,Education,Python,28152,Tablet
+2023-10-22,India,Travel,Paris,79116,Mobile
+2023-04-23,Canada,Health,Meditation,33853,Mobile
+2023-04-23,USA,Technology,AI,47955,Mobile
+2023-01-15,India,Education,Data Science,35782,Mobile
+2024-04-14,USA,Travel,New York,98735,Mobile
+2024-11-24,UK,Entertainment,Cricket,68271,Tablet
+2024-03-24,India,Technology,Google Pixel,81623,Mobile
+2024-02-11,Australia,Education,Data Science,5082,Mobile
+2024-01-14,Australia,Entertainment,Cricket,15150,Desktop
+2023-03-12,UK,Entertainment,Taylor Swift,80730,Mobile
+2023-09-03,Canada,Technology,ChatGPT,83978,Tablet
+2023-12-03,Canada,Education,Data Science,70541,Desktop
+2024-06-23,Germany,Entertainment,FIFA,13999,Tablet
+2024-10-06,India,Technology,Cloud Computing,57370,Desktop
+2023-10-29,Germany,Travel,New York,53262,Desktop
+2024-01-14,UK,Technology,iPhone,88177,Desktop
+2024-09-01,Germany,Health,Meditation,9799,Mobile
+2024-01-21,USA,Technology,AI,98594,Tablet
+2024-05-12,USA,Health,Meditation,77869,Tablet
+2024-08-18,USA,Education,Data Science,54845,Desktop
+2023-09-10,Canada,Entertainment,Taylor Swift,41953,Desktop
+2024-03-24,India,Technology,Cloud Computing,21280,Tablet
+2023-04-02,UK,Entertainment,Netflix,73910,Desktop
+2024-05-26,India,Technology,iPhone,57244,Tablet
+2024-08-25,Australia,Education,IELTS,73972,Mobile
+2023-01-22,India,Education,Data Science,36818,Tablet
+2023-11-05,USA,Health,COVID Vaccine,24777,Mobile
+2023-02-26,India,Education,MBA,98120,Tablet
+2024-10-27,Canada,Technology,AI,29197,Desktop
+2023-10-29,India,Entertainment,Cricket,49503,Desktop
+2024-06-16,USA,Health,Fitness,7895,Mobile
+2023-02-12,Australia,Travel,Dubai,11693,Desktop
+2024-03-10,Canada,Entertainment,Cricket,58939,Desktop
+2024-11-03,Canada,Health,Meditation,15918,Desktop
+2023-09-10,Australia,Entertainment,Taylor Swift,89930,Tablet
+2024-08-18,UK,Entertainment,FIFA,6952,Mobile
+2023-02-19,USA,Entertainment,FIFA,27794,Desktop
+2024-11-10,UK,Travel,Paris,38938,Desktop
+2024-03-17,Australia,Technology,AI,57446,Mobile
+2024-04-21,Australia,Travel,New York,31161,Tablet
+2023-03-05,Germany,Education,Data Science,98260,Mobile
+2024-02-11,USA,Entertainment,Taylor Swift,42033,Tablet
+2023-12-24,Australia,Entertainment,FIFA,84904,Desktop
+2023-12-24,USA,Health,Yoga,43568,Mobile
+2024-09-08,UK,Education,MBA,12551,Desktop
+2024-01-21,Canada,Technology,ChatGPT,53487,Tablet
+2023-10-01,Australia,Technology,Google Pixel,45500,Mobile
+2023-03-05,Canada,Health,Meditation,83998,Mobile
+2023-06-18,UK,Education,IELTS,47019,Tablet
+2023-04-02,India,Travel,Paris,34550,Mobile
+2023-05-14,Australia,Travel,Dubai,10876,Mobile
+2024-11-03,Canada,Entertainment,Cricket,76952,Desktop
+2023-10-15,Australia,Education,IELTS,42436,Mobile
+2024-02-25,Germany,Entertainment,Taylor Swift,83756,Desktop
+2023-02-19,UK,Health,Fitness,67497,Mobile
+2024-02-04,USA,Health,Mental Health,8456,Desktop
+2024-07-28,USA,Health,Yoga,81610,Tablet
+2024-02-18,Canada,Education,MBA,73655,Tablet
+2024-05-26,Australia,Technology,Google Pixel,25672,Desktop
+2024-03-24,India,Education,MBA,9109,Desktop
+2024-09-29,USA,Technology,iPhone,67132,Tablet
+2023-08-06,Australia,Travel,Rishikesh,58377,Desktop
